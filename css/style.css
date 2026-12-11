@@ -1,0 +1,224 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+nav{
+    background: #fff;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    padding: 10px;
+}
+.logo{
+    display: flex;
+    margin-left: 50px;
+}
+.logo img{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+.logo-text h3{
+    font-size: 25px;
+    color: orange;
+    margin-left: 10px;
+}
+.logo-text h3 strong{
+    color: black;
+}
+.nav-links{
+    margin-right: 40px;
+}
+.nav-links a{
+    font-size: 22px;
+    text-decoration: none;
+    margin: 10px;
+    color: darkslategray;
+    position: relative;
+     transition: width 0.2s ease;
+}
+.nav-links a:hover{
+    color: orange;
+
+}
+.nav-links a::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    background: orange;
+    bottom: -5px;
+    left: 0;
+    transition: width 0.2s ease;
+}
+.nav-links a:hover::after{
+    width: 100%;
+}
+.body-top{
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/home_life.jpg");
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.body-top h4{
+    color: bisque;
+    font-size: 30px;
+    align-self: flex-start;
+    margin: 30px;
+}
+.body-top h4 strong{
+    color: orange;
+}
+.body-top h1{
+    font-size: 45px;
+    color: white;
+   
+}
+.body-top h1 strong{
+    color: orange;
+}
+.body-top p{
+    color: white;
+    margin: 15px;
+    margin-left: 200px;
+    margin-right: 200px;
+    font-size: 25px;
+    text-align: center;
+}
+.body-top a button{
+    padding: 20px 35px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    margin-left: 15px;
+    background: orange;
+    color: white;
+    transition: 0.3s ease;
+}
+.body-top a button:hover{
+    background: white;
+    color: blue;
+}
+.body-top a .cont-btn{
+    background: transparent;
+    border: 2px solid white;
+}
+.body-top a .cont-btn:hover{
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7));
+    color: white;
+}
+.body-middle-top{
+    width: 100%;
+    /* margin: 20px; */
+    padding: 10px;
+    /* background: steelblue; */
+    /* border-radius: 10px;    */
+}
+.body-middle-top h3{
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 20px;
+    color: rgb(43, 43, 48);
+}
+.top-card-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.top-card-container .top-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-radius: 12px;
+    background: rgb(235, 229, 221);
+    transition: 0.3s ease;
+}
+.top-card-container .top-card:hover{
+    box-shadow: 0 0 20px rgba(37, 99, 235, 0.7);
+}
+.top-card h5{
+    color: blue;
+    font-size: 35px;
+    margin: 6px;
+}
+.top-card h6{
+    font-size: 22px;
+    color: purple;
+}
+
+.body-middle h2{
+    color: darkblue;
+    font-size: 40px;
+    text-align: center;
+    margin: 30px;
+}
+.body-middle p{
+    text-align: center;
+    color: grey;
+    font-size: 20px;
+}
+.card-container{
+    display: flex;
+    justify-content: space-between;
+    margin: 25px;
+    
+}
+.body-middle .card-container .home-card{
+    width: 320px;
+    height: 300px;
+    border-radius: 12px;
+    background: whitesmoke;
+    transition: 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+.body-middle .card-container .home-card:hover{
+    box-shadow: 4px 5px 6px blueviolet;
+    transform: translateY(-10px);
+}
+.home-card i{
+    font-size: 30px;
+    color: rgb(62, 34, 88);
+    
+}
+.home-card h4{
+    color: orangered;
+    font-size: 25px;
+    margin: 15px;
+}
+.home-card p{
+    font-size: 18px;
+    color: gray;
+}
+.home-card a button{
+    padding: 10px 20px;
+    margin: 20px;
+    border-radius: 10px;
+    color: blue;
+    font-size: 16px;
+    border: 2px solid blue;
+    background: transparent;
+    transition: 0.3s ease;
+}
+.home-card a button:hover{
+    color: white;
+    background: blue;
+}
